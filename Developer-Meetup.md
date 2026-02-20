@@ -2,7 +2,7 @@ The Eclipse iceoryx developer meetup happens monthly on the first Tuesday at 17:
 Everyone is invited to join who is working on iceoryx(2) or related projects and has questions regarding iceoryx
 or just want to have a nice coffee chat with the developers about whatever comes into your mind.
 
-Link to the meeting: https://eclipse.zoom.us/j/95918504483?pwd=RWM5Y1pkeStKVDZsU09EY1hnclREUT09
+Link to the meeting: [Jitsi](https://app.element.io/jitsi.html#conferenceDomain=meet.element.io&conferenceId=JitsiVtfrqukadefbqiqfxryxabai&userId=&roomId=!AooDAAwkyNWwkMElpt%3Agitter.im&roomName=eclipse%2Ficeoryx&startWithAudioMuted=true&startWithVideoMuted=true&language=en)
 
 The host can create a new page for the meeting minutes in this wiki with the date in the name.
 
@@ -15,7 +15,7 @@ Template:
 
 **Time:** 17:00 CEST
 
-**Link:** https://eclipse.zoom.us/j/95918504483?pwd=RWM5Y1pkeStKVDZsU09EY1hnclREUT09
+**Link:** [Jitsi](https://app.element.io/jitsi.html#conferenceDomain=meet.element.io&conferenceId=JitsiVtfrqukadefbqiqfxryxabai&userId=&roomId=!AooDAAwkyNWwkMElpt%3Agitter.im&roomName=eclipse%2Ficeoryx&startWithAudioMuted=true&startWithVideoMuted=true&language=en)
 
 ## Talking points
 
